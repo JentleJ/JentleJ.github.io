@@ -1,6 +1,6 @@
 ![หน้า](./assets/propic.jpg)
 
-## Personal Info
+## ℹ️ Personal Info
 - **Name:** Wetphisit Phuthathap
 - **Nickname:** JayJay
 
