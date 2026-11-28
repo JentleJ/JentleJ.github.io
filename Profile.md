@@ -4,6 +4,8 @@
 - **Name:** Wetphisit Phuthathap
 - **Nickname:** JayJay
 
+[linkedin](https://www.linkedin.com/in/wetphisit-phuthathap-a5069938b/)
+
 **I am professional problem creator. Love offensive security beacause it's cool as heaven.**
 
 Don't wanna be showoff but... 😎  
