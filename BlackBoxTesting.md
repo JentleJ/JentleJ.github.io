@@ -1,1 +1,19 @@
+# ⬛ Black-Box Testing 
 
+### นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+Testing where no internal details of the system implementation are used.
+
+**คำแปล**: การทดสอบโดยไม่อาศัยข้อมูลหรือรายละเอียดภายในเกี่ยวกับการออกแบบและการทำงานของระบบ
+
+---
+
+### นิยามตาม [NIST Glossary](https://csrc.nist.gov/glossary/term/black_box_testing)
+A method of software testing that examines the functionality of an application without peering into its internal structures or workings. This method of test can be applied to virtually every level of software testing: unit, integration, system and acceptance.
+
+**คำแปล**: วิธีการทดสอบซอฟต์แวร์ที่ตรวจสอบฟังก์ชันการทำงานของแอปพลิเคชัน โดยไม่ตรวจสอบโครงสร้างภายในหรือกลไกการทำงานของแอปพลิเคชัน วิธีการทดสอบนี้สามารถนำไปใช้ได้กับการทดสอบซอฟต์แวร์แทบทุกระดับ ได้แก่ Unit, Integration, System และ Acceptance Testing  
+- Unit Testing — การทดสอบหน่วยย่อย  
+- Integration Testing — การทดสอบการทำงานร่วมกันระหว่างส่วนต่าง ๆ  
+- System Testing — การทดสอบระบบโดยรวม  
+- Acceptance Testing — การทดสอบเพื่อยอมรับระบบ
+
+---
