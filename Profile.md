@@ -4,15 +4,13 @@
 - **Name:** Wetphisit Phuthathap
 - **Nickname:** JayJay
 
-I am professional problem creator. Love offensive security beacause it's cool as heaven
+I am professional problem creator. Love offensive security beacause it's cool as heaven.
 
-Don't wanna be showoff but  
-**Certification**: CC | CRTP | ZEPHYR | CNPen | CRTA
-
+Don't wanna be showoff but... 😎  
 | CERT | IMG |
 | :--- | :---: |
-| CC | ![รูปที่ 1](./assets/img1.png) |
-| CRTP | ![รูปที่ 2](./assets/img2.png) |
-| ZEPHYR | ![รูปที่ 1](./assets/img1.png) |
-| CNPen | ![รูปที่ 2](./assets/img2.png) |
-| CRTA | ![รูปที่ 2](./assets/img2.png) |
+| CC | ![CC](./assets/CC.jpg) |
+| CRTP | ![CRTP](./assets/CRTP.png) |
+| ZEPHYR | ![ZEPHYR](./assets/ZEPHYR.jpg) |
+| CNPen | ![CNPen](./assets/CNPen.jpg) |
+| CRTA | ![CRTA](./assets/CRTA.png) |
