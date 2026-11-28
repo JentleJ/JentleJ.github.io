@@ -7,5 +7,4 @@
 > [!CAUTION]
 > Capability: Professional Problem Creator
 
-> [!IMPORTANT]
-> I love she but she love him.
+![DANGER] I love she but she love him.
