@@ -1,1 +1,1 @@
-[[Profile.md]]
+![My Profile](./Profile.md)
