@@ -1,4 +1,8 @@
-_wetphisit host ssh server on WSL(kali linux)_  
+_wetphisit host ssh server on WSL(kali linux) port 2222_  
+
+```bash
+ssh user@192.168.x.x -p 2222
+```  
 
 ## Add Users
 ![adduser](./assets/users-add.png)
@@ -12,6 +16,10 @@ _wetphisit host ssh server on WSL(kali linux)_
 ## ssh from IOS application (Easy ssh)
 ![ssh-ios](./assets/ssh-ios.jpg)
 
+## ssh from cent-OS
+![ssh-ios](./assets/ssh-cent.png)
+
+## Group Members
 Thanakit Thongphetburapha 6630200233 [Github Page](https://dekpete888.github.io/profile)  
 Phutthipong Pholkeng 6630200462 [Github Page](https://devphutthi.github.io/Profile)  
 Wetphisit Phuthathap 6630200551  
