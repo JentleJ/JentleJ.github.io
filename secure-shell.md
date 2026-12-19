@@ -1,6 +1,7 @@
 _wetphisit host ssh server on WSL(kali linux) port 2222_  
 
 ```bash
+#how to connect
 ssh user@192.168.x.x -p 2222
 ```  
 
