@@ -33,7 +33,7 @@ ssh user@192.168.x.x -p 2222
 ![ssh-ios](./assets/ssh-cent.png)
 
 ## Group Members
-Thanakit Thongphetburapha 6630200233 [Github Page](https://dekpete888.github.io/profile)  
-Phutthipong Pholkeng 6630200462 [Github Page](https://devphutthi.github.io/Profile)  
-Wetphisit Phuthathap 6630200551  
-Sappwat Tantarat 6630200586 [Github Page](https://v-isi0nzer-o.github.io/)
+Thanakit Thongphetburapha 6630200233 [Github Page](https://dekpete888.github.io/secure-shell)  
+Phutthipong Pholkeng 6630200462 [Github Page](https://devphutthi.github.io/secure-shell)  
+Wetphisit Phuthathap 6630200551 [Github Page](https://JentleJ.github.io/secure-shell)  
+Sappwat Tantarat 6630200586 [Github Page](https://v-isi0nzer-o.github.io/secure-shell)
