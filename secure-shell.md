@@ -8,8 +8,18 @@ ssh user@192.168.x.x -p 2222
 ## Add Users
 ![adduser](./assets/users-add.png)
 
-## who command
-![who](./assets/who-command.png)
+## who command  
+**WSL**  
+![who](./assets/Screenshot%202026-12-26%20101920.png)  
+
+**cent-OS**  
+![who](./assets/4dba2988-f0d0-41c6-a0b4-167b686a43f9.jpg)  
+
+**Easy ssh**  
+![who](./assets/957926029_1111481945244165_6092965718651865666_n.jpg)  
+
+**Termius**  
+![who](./assets/957154186_2902905146747163_6398918732128553333_n.jpg)  
 
 ## ssh from android application (Termius)
 ![ssh-android](./assets/ssh-androi.png)
